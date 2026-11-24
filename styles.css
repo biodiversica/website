@@ -233,6 +233,7 @@ a { color: var(--green); }
 .formula { font-family: var(--mono); font-size: .75rem; color: var(--mint); }
 .site-footer a { color: var(--cream); text-decoration: none; }
 .site-footer a:hover { color: var(--mint); }
+.site-footer .gh { display: inline-flex; vertical-align: middle; }
 
 /* ---------- responsive ---------- */
 
